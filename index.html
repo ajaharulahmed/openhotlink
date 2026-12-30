@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenHotlink — VideoNext aur FileNext link kholo</title>
+<meta name="description" content="VideoNext ya FileNext ka share link yahan paste karo, link check hoga aur official page khulega jahan video chalega ya download hoga.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#">
+    <img src="favicon.svg" alt="" width="28" height="28">
+    <span>OpenHotlink</span>
+  </a>
+  <nav>
+    <a href="#kaise">Kaise kaam karta hai</a>
+    <a href="#plans">Plans</a>
+    <a href="#faq">Sawaal</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Chat mein aaya link, seedha official page par kholo</h1>
+      <p class="lede">VideoNext ya FileNext ka share link paste karo. OpenHotlink link check karke official page khol deta hai, jahan video chalta hai ya download hota hai.</p>
+
+      <div class="link-box">
+        <label for="link-input">Apna share link paste karo</label>
+        <div class="link-row">
+          <input id="link-input" type="url" inputmode="url" autocomplete="off"
+                 placeholder="https://videonext.in/s/xxxx">
+          <button id="paste-btn" type="button" class="btn btn-quiet" hidden>Paste</button>
+        </div>
+        <button id="open-btn" type="button" class="btn btn-main">Link kholo</button>
+        <p id="link-error" class="error" role="alert" hidden></p>
+        <p class="fine">Sirf wahi link kholo jise use karne ki permission hai. OpenHotlink koi file host nahi karta.</p>
+      </div>
+
+      <div id="processing" class="processing" hidden aria-live="polite">
+        <p class="processing-text"><span class="spinner" aria-hidden="true"></span>Link check ho raha hai…</p>
+        <!-- Ad 1 of 3 (free): processing ke samay. Code khaali hai to nahi dikhega. -->
+        <div class="ad-slot ad-in-card" id="ad-processing" hidden aria-label="Advertisement">
+          <p class="ad-label">Advertisement</p>
+          <div class="ad-body" data-ad-slot="processing"></div>
+        </div>
+        <button id="processing-continue" type="button" class="btn btn-main">Aage badho</button>
+      </div>
+
+      <div id="file-card" class="file-card" hidden>
+        <p class="card-kicker">Link sahi hai</p>
+        <h2 id="card-title">Share link mil gaya</h2>
+        <p class="card-meta"><span id="card-host"></span> · code <span id="card-code" class="mono"></span></p>
+        <p id="card-size" class="card-meta" hidden></p>
+        <!-- Ad 2 of 3 (free): play se pehle, official button ke upar. -->
+        <div class="ad-slot ad-in-card" id="ad-preplay" hidden aria-label="Advertisement">
+          <p class="ad-label">Advertisement</p>
+          <div class="ad-body" data-ad-slot="preplay"></div>
+        </div>
+        <div class="card-actions">
+          <a id="card-official" class="btn btn-main" href="#" target="_blank" rel="noopener">Official page par kholo</a>
+          <a id="card-play" class="btn btn-quiet" href="#" target="_blank" rel="noopener" hidden>Play</a>
+          <a id="card-download" class="btn btn-quiet" href="#" target="_blank" rel="noopener" hidden>Download</a>
+        </div>
+        <!-- Ad 3 of 3 (free): video card ke saath. Video official page
+             par chalta hai, ye ad unke player ke andar nahi dikhta. -->
+        <div class="ad-slot ad-in-card" id="ad-invideo" hidden aria-label="Advertisement">
+          <p class="ad-label">Advertisement</p>
+          <div class="ad-body" data-ad-slot="invideo"></div>
+        </div>
+        <p class="fine">Play aur download official page par hota hai. Wahan sign-in ya Premium FileNext ke niyam se lag sakta hai.</p>
+      </div>
+    </div>
+
+    <div class="scene" aria-hidden="true">
+      <div class="phone">
+        <div class="chat-head">
+          <span class="avatar">D</span>
+          <span class="chat-name">Dost</span>
+        </div>
+        <div class="bubble bubble-in">Ye wala video dekh, link bhej raha hoon</div>
+        <div class="bubble bubble-link">videonext.in/s/5eb3c489…</div>
+        <div class="bubble bubble-out">Khul gaya, official page par chal raha hai</div>
+      </div>
+      <div class="route"><span></span></div>
+      <div class="scene-card">
+        <div class="scene-thumb">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"></polygon></svg>
+        </div>
+        <div>
+          <p class="scene-title">Shared video</p>
+          <p class="scene-meta">Official page · FileNext</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kaise" class="section">
+    <h2>Kaise kaam karta hai</h2>
+    <ol class="steps">
+      <li>
+        <span class="step-no">1</span>
+        <div>
+          <h3>Link copy karo</h3>
+          <p>Telegram ya WhatsApp mein aaye VideoNext/FileNext link ko long-press karke copy karo.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">2</span>
+        <div>
+          <h3>Yahan paste karo</h3>
+          <p>Upar wale box mein link paste karke "Link kholo" dabao. Galat link par saaf error milega.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step-no">3</span>
+        <div>
+          <h3>Official page khulega</h3>
+          <p>Card par button dabate hi official share page khulta hai. Video wahi chalega ya download hoga.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="plans" class="section">
+    <h2>Plans</h2>
+    <p class="section-lede">Teen simple plan. Jo din chahiye, wahi chuno. Free use mein kul 3 ads dikhenge: link check hote samay, play se pehle, aur video card ke saath. Premium lene par koi ads nahi dikhenge aur roz ki video limit badh jayegi. Payment abhi chalu nahi hai, isliye premium abhi active nahi hai. Quality official page par jo available hogi, wahi milegi.</p>
+    <div class="plans">
+      <article class="plan">
+        <h3>Starter</h3>
+        <p class="price">₹39</p>
+        <p class="days">19 days</p>
+        <p class="plan-benefit">Roz 5 video · Premium mein koi ads nahi</p>
+        <button type="button" class="btn btn-quiet" data-plan="starter">Plan lo</button>
+        <p class="plan-note" hidden>Payment jald aayega</p>
+      </article>
+      <article class="plan plan-main">
+        <p class="plan-tag">Sabse zyada liya jata hai</p>
+        <h3>Popular</h3>
+        <p class="price">₹49</p>
+        <p class="days">29 days</p>
+        <p class="plan-benefit">Roz 15 video · Premium mein koi ads nahi</p>
+        <button type="button" class="btn btn-main" data-plan="popular">Plan lo</button>
+        <p class="plan-note" hidden>Payment jald aayega</p>
+      </article>
+      <article class="plan">
+        <h3>Value</h3>
+        <p class="price">₹79</p>
+        <p class="days">45 days</p>
+        <p class="plan-benefit">Unlimited video · Premium mein koi ads nahi</p>
+        <button type="button" class="btn btn-quiet" data-plan="value">Plan lo</button>
+        <p class="plan-note" hidden>Payment jald aayega</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <h2>Aam sawaal</h2>
+    <details>
+      <summary>Kaun se link chalte hain?</summary>
+      <p>videonext.in, filenext.in aur openfile.one ke share link, jo <span class="mono">/s/</span> se shuru hote hain.</p>
+    </details>
+    <details>
+      <summary>Video yahi page par chalega?</summary>
+      <p>Nahi. OpenHotlink link check karke official page kholta hai. Play aur download wahi hota hai, FileNext ke niyam se.</p>
+    </details>
+    <details>
+      <summary>Link khul nahi raha, kyun?</summary>
+      <p>File delete ho gayi ho, share band kar diya gaya ho, ya link adhoora copy hua ho to official page bhi nahi khulta. Bhejne wale se naya link mango.</p>
+    </details>
+    <details>
+      <summary>Quality kitni milegi?</summary>
+      <p>Quality FileNext tay karta hai. Premium mein ads band honge aur roz ki limit badhegi, lekin HD download ka vaada nahi hai. Official page par jo quality available hogi, wahi milegi.</p>
+    </details>
+    <details>
+      <summary>Ads kyun dikhte hain?</summary>
+      <p>Free use mein kul 3 ads dikhenge: link check hote samay ek, play se pehle ek, aur video card ke saath ek. Video official page par chalta hai, isliye teesra ad unke player ke andar nahi, card ke saath dikhta hai. Premium plan mein koi ads nahi dikhenge. Payment chalu hone ke baad hi premium active hoga.</p>
+    </details>
+    <details>
+      <summary>Kya ye FileNext ki apni site hai?</summary>
+      <p>Nahi. OpenHotlink alag site hai, FileNext ya VideoNext se judi hui nahi hai.</p>
+    </details>
+  </section>
+
+  <section class="section legal">
+    <h2>Terms, privacy aur takedown</h2>
+    <h3>Terms</h3>
+    <p>OpenHotlink sirf link ka shape check karke official share page kholta hai. Koi file yahan host, store ya list nahi hoti. Sirf wahi link kholo jise use karne ki tumhe permission hai.</p>
+    <h3>Privacy</h3>
+    <p>Paste kiya link tumhare browser mein hi check hota hai. Is page par account nahi banta aur link kahin bheja nahi jata.</p>
+    <h3>Copyright / takedown</h3>
+    <p>Agar tum kisi file ke rights owner ho aur chahte ho ki uska link yahan se na khule, to link ke saath sampark karo: <a id="support-email" href="#plans">support email jald aayega</a>. Sahi shikayat par woh link block kar diya jayega.</p>
+  </section>
+</main>
+
+<footer>
+  <p>OpenHotlink · VideoNext/FileNext link opener</p>
+  <p class="fine">FileNext, VideoNext aur TeraBox se koi sambandh nahi hai.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
