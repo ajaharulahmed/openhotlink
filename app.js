@@ -255,10 +255,16 @@ if (typeof document !== "undefined") {
       }
     });
 
-    var emailEl = document.getElementById("support-email");
-    if (emailEl && config.SUPPORT_EMAIL) {
-      emailEl.textContent = config.SUPPORT_EMAIL;
-      emailEl.href = "mailto:" + config.SUPPORT_EMAIL;
+    // Support email config se aata hai. Khaali hai to page par
+    // "jald aayega" wala sachcha text rehta hai, nakli email nahi.
+    if (config.SUPPORT_EMAIL) {
+      document.querySelectorAll(".js-support-email").forEach(function (slot) {
+        var link = document.createElement("a");
+        link.href = "mailto:" + config.SUPPORT_EMAIL;
+        link.textContent = config.SUPPORT_EMAIL;
+        slot.textContent = "";
+        slot.appendChild(link);
+      });
     }
   });
 }
